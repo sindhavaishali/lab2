@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Book Store</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./js/bootstrap.js">
+    <style>
+        body {
+    background-color: #d0e7ff;
+}
+        .header-section {
+            padding-top: 3rem;
+            padding-bottom: 3rem;
+        }
+        .card {
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+        }
+        .category-link {
+            transition: all 0.2s ease-in-out;
+            border: 2px solid transparent;
+        }
+        .category-link:hover {
+            transform: scale(1.05);
+        }
+        .category-link.bg-primary {
+            background-color: #7698cc ;
+            color: white;
+            border-color: #0d6efd;
+        }
+        .category-link.bg-success {
+            background-color: #198754 ;
+            color: white;
+            border-color: #198754;
+        }
+        .category-link.bg-warning {
+            background-color: #ffc107 ;
+            color: #212529;
+            border-color: #ffc107;
+        }
+        .category-link.bg-info {
+            background-color: #0dcaf0 ;
+            color: #212529;
+            border-color: #0dcaf0;
+        }
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body style="background-color: #bdf1fa;">
+
+    <div class="container my-5">
+
+        <!-- Header -->
+        <header class="text-center header-section">
+            <h1 class="display-3 fw-bold text-dark">Ajay Book Store</h1>
+            <p class="lead text-muted">Your Gateway to a World of Stories</p>
+        </header>
+        
+        <!-- Browse by Category Section -->
+        <section class="mb-5">
+            <h2 class="text-center h3 fw-bold mb-4">Browse by Category</h2>
+            <div class="row g-3 justify-content-center">
+                <!-- Category Cards -->
+                <div class="col-6 col-sm-4 col-md-3">
+                    <a href="Fiction.html" class="btn btn-lg btn-danger w-100 py-4 rounded-4 category-link">Fiction</a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                    <a href="Science.html" class="btn btn-lg btn-success w-100 py-4 rounded-4 category-link">Science</a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                    <a href="Biography.html" class="btn btn-lg btn-warning w-100 py-4 rounded-4 category-link">Biography</a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                    <a href="Child.html" class="btn btn-lg btn-info w-100 py-4 rounded-4 category-link">Child</a>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Book Sections -->
+        <main>
+            <!-- New Arrivals Section -->
+            <section class="mb-5">
+                <div class="bg-primary">
+                    <h2 class="text-center h3 fw-bold mb-4">New Arrivals</h2>
+                    
+                </div>
+                <div class="row g-4">
+                    <!-- Book Item 1 -->
+                    <div class="col-md-4">
+                        <div class="book-item p-3">
+                            <h5 class="fw-bold">The Midnight Library</h5>
+                            <p class="text-muted">A novel about life, regrets, and second chances.</p>
+                        </div>
+                    </div>
+                    <!-- Book Item 2 -->
+                    <div class="col-md-4">
+                        <div class="book-item p-3">
+                            <h5 class="fw-bold">Atomic Habits</h5>
+                            <p class="text-muted">A powerful guide on building good habits and breaking bad ones.</p>
+                        </div>
+                    </div>
+                    <!-- Book Item 3 -->
+                    <div class="col-md-4">
+                        <div class="book-item p-3">
+                            <h5 class="fw-bold">The Silent Patients</h5>
+                            <p class="text-muted">A psychological thriller with a shocking twist.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Best Sellers Section -->
+            <section>
+                <div class="bg-primary">
+                    <h2 class="text-center h3 fw-bold mb-4">Best Sellers</h2>
+
+                </div>
+                <div class="row g-4">
+                    <!-- Book Item 1 -->
+                    <div class="col-md-4">
+                        <div class="book-item p-3">
+                            <h5 class="fw-bold">Harry Potter Series</h5>
+                            <p class="text-muted">An epic fantasy series loved across generations.</p>
+                        </div>
+                    </div>
+                    <!-- Book Item 2 -->
+                    <div class="col-md-4">
+                        <div class="book-item p-3">
+                            <h5 class="fw-bold">Rich Dad Poor Dad</h5>
+                            <p class="text-muted">Personal finance lessons told through two fathers' stories.</p>
+                        </div>
+                    </div>
+                    <!-- Book Item 3 -->
+                    <div class="col-md-4">
+                        <div class="book-item p-3">
+                            <h5 class="fw-bold">The Alchemist</h5>
+                            <p class="text-muted">A tale of a young shepherd's quest for treasure.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

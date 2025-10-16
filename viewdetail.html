@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details Page</title>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+        <link rel="stylesheet" href="./css/bootstrap.css">
+        <link rel="stylesheet" href="./js/bootstrap.js">
+</head>
+
+<body style="background-color: #bdf1fa;">
+    <nav class="navbar navbar-light bg-light">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1 ">Details Page</span>
+            <div class="d-flex">
+                <button class="btn btn-outline-dark me-3 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasFilters" aria-controls="offcanvasFilters">
+                    Filters
+                </button>
+                <button class="btn btn-light position-relative" type="button">
+                    Cart
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                      3+
+                      <span class="visually-hidden">unread messages</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Button group for filtering by genre -->
+    <div class="container mt-3">
+        <div class="d-none d-md-block">
+            <div class="btn-group" role="group" aria-label="Genre filter buttons">
+                <button type="button" class="btn btn-outline-secondary">All</button>
+                <button type="button" class="btn btn-outline-secondary">Science Fiction</button>
+                <button type="button" class="btn btn-outline-secondary">Fantasy</button>
+                <button type="button" class="btn btn-outline-secondary">Science</button>
+            </div>
+        </div>
+        <div class="mt-3">
+            <div class="input-group">
+                <input type="search" class="form-control" placeholder="Search for books...">
+                <button class="btn btn-outline-secondary" type="button">
+                    <span class="me-2">&#x1F50D;</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert container for dynamic messages -->
+    <div class="container my-3" id="alert-container"></div>
+
+    <div class="container my-5">
+        <!-- Book 1: Children of Time -->
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center">
+                <img src="./images/Children of Time.jpg" class="rounded img-fluid d-block mx-auto mb-4" alt="Children of Time cover">
+                <div class="text-center">
+                    <button class="btn btn-outline-secondary me-2 p-2" onclick="showToast()">
+                        &#x1F496;
+                    </button>
+                    <button class="btn btn-light me-2" onclick="showAlert('Added to Cart', 'success')">Add to cart</button>
+                    <button class="btn btn-light me-2" id="buyNowBtn1" onclick="simulateCheckout(1)">Buy Now!</button>
+                </div>
+            </div>
+            
+            <div class="col-md-7 mt-4 mt-md-0">
+                <h1 class="display-5">
+                    Children of Time
+                    <span class="badge bg-warning text-dark align-middle">4.5★</span>
+                </h1>
+                <p class="lead">By Adrian Tchaikovsky</p>
+                <p><strong>Genre:</strong> Science Fiction</p>
+                <p><strong>Price:</strong> ₹531</p>
+                <p><strong>ISBN:</strong> 978-1447273301</p>
+                
+                <div class="mt-4">
+                    <h4>Book Description</h4>
+                    <p class="p-4 mb-3 bg-body-tertiary rounded-3">
+                        Children of Time is a gripping sci-fi novel where humanity’s last survivors search for a new home, while on a distant planet, intelligent spiders evolve under the guidance of a rogue AI. It’s a thrilling tale of survival, evolution, and unexpected alliances.
+                    </p>
+                    <div class="progress" role="progressbar" aria-label="Reading progress" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                      <div class="progress-bar" style="width: 75%"></div>
+                    </div>
+                    <small class="text-muted d-block mt-1">Reading Progress: 75%</small>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Book 2: The Time Machine -->
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center">
+                <img src="./images/The Time Machine.jpg" class="rounded img-fluid d-block mx-auto mb-4" alt="The Time Machine cover">
+                <div class="text-center">
+                    <button class="btn btn-outline-secondary me-2 p-2" onclick="showToast()">
+                        &#x1F496;
+                    </button>
+                    <button class="btn btn-light me-2" onclick="showAlert('Added to Cart', 'success')">Add to cart</button>
+                    <button class="btn btn-light me-2" id="buyNowBtn2" onclick="simulateCheckout(2)">Buy Now!</button>
+                </div>
+            </div>
+            
+            <div class="col-md-7 mt-4 mt-md-0">
+                <h1 class="display-5">
+                    The Time Machine
+                    <span class="badge bg-warning text-dark align-middle">4.4★</span>
+                </h1>
+                <p class="lead">By H.G. Wells</p>
+                <p><strong>Genre:</strong> Science Fiction</p>
+                <p><strong>Price:</strong> ₹195</p>
+                <p><strong>ISBN:</strong> 978-0743487733</p>
+                
+                <div class="mt-4">
+                    <h4>Book Description</h4>
+                    <p class="p-4 mb-3 bg-body-tertiary rounded-3">
+                        The Time Machine is a classic science fiction novella about a scientist who invents a machine that lets him travel far into the future. There, he discovers two strange societies—the peaceful Eloi and the dangerous Morlocks—and learns about the possible fate of humanity.
+                    </p>
+                    <div class="progress" role="progressbar" aria-label="Reading progress" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 50%"></div>
+                    </div>
+                    <small class="text-muted d-block mt-1">Reading Progress: 50%</small>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+        
+        <!-- Book 3: The Theory of Everything -->
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center">
+                <img src="./images/The Theory of Everything.jpg" class="rounded img-fluid d-block mx-auto mb-4" alt="The Theory of Everything cover">
+                <div class="text-center">
+                    <button class="btn btn-outline-secondary me-2 p-2" onclick="showToast()">
+                       &#x1F496;
+                    </button>
+                    <button class="btn btn-light me-2" onclick="showAlert('Added to Cart', 'success')">Add to cart</button>
+                    <button class="btn btn-light me-2" id="buyNowBtn3" onclick="simulateCheckout(3)">Buy Now!</button>
+                </div>
+            </div>
+            
+            <div class="col-md-7 mt-4 mt-md-0">
+                <h1 class="display-5">
+                    The Theory of Everything
+                    <span class="badge bg-warning text-dark align-middle">4.1★</span>
+                </h1>
+                <p class="lead">By Stephen Hawking</p>
+                <p><strong>Genre:</strong> Science & Cosmology</p>
+                <p><strong>Price:</strong> ₹172</p>
+                <p><strong>ISBN:</strong> 978-1597775083</p>
+                
+                <div class="mt-4">
+                    <h4>Book Description</h4>
+                    <p class="p-4 mb-3 bg-body-tertiary rounded-3">
+                        A concise collection of Stephen Hawking's lectures, offering insights into the universe's origins, black holes, and the nature of time, presented in an accessible manner.
+                    </p>
+                    <div class="progress" role="progressbar" aria-label="Reading progress" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 90%"></div>
+                    </div>
+                    <small class="text-muted d-block mt-1">Reading Progress: 90%</small>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Book 4: The Buried Giant -->
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center">
+                <img src="./images/The Buried Giant.jpg" class="rounded img-fluid d-block mx-auto mb-4" alt="The Buried Giant cover">
+                <div class="text-center">
+                    <button class="btn btn-outline-secondary me-2 p-2" onclick="showToast()">
+                        &#x1F496;
+                    </button>
+                    <button class="btn btn-light me-2" onclick="showAlert('Added to Cart', 'success')">Add to cart</button>
+                    <button class="btn btn-light me-2" id="buyNowBtn4" onclick="simulateCheckout(4)">Buy Now!</button>
+                </div>
+            </div>
+            
+            <div class="col-md-7 mt-4 mt-md-0">
+                <h1 class="display-5">
+                    The Buried Giant
+                    <span class="badge bg-warning text-dark align-middle">3.5★</span>
+                </h1>
+                <p class="lead">By Kazuo Ishiguro</p>
+                <p><strong>Genre:</strong> Fantasy, Historical Fiction</p>
+                <p><strong>Price:</strong> ₹361</p>
+                <p><strong>ISBN:</strong> 978-0307455793</p>
+                
+                <div class="mt-4">
+                    <h4>Book Description</h4>
+                    <p class="p-4 mb-3 bg-body-tertiary rounded-3">
+                        Set in post-Arthurian Britain, this novel follows an elderly couple's quest to find their son amidst a fog that clouds memories, exploring themes of collective memory and reconciliation.
+                    </p>
+                    <div class="progress" role="progressbar" aria-label="Reading progress" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 25%"></div>
+                    </div>
+                    <small class="text-muted d-block mt-1">Reading Progress: 25%</small>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Book 5: Stardust -->
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center">
+                <img src="./images/Stardust.jpg" class="rounded img-fluid d-block mx-auto mb-4" alt="Stardust cover">
+                <div class="text-center">
+                    <button class="btn btn-outline-secondary me-2 p-2" onclick="showToast()">
+                        &#x1F496;
+                    </button>
+                    <button class="btn btn-light me-2" onclick="showAlert('Added to Cart', 'success')">Add to cart</button>
+                    <button class="btn btn-light me-2" id="buyNowBtn5" onclick="simulateCheckout(5)">Buy Now!</button>
+                </div>
+            </div>
+            
+            <div class="col-md-7 mt-4 mt-md-0">
+                <h1 class="display-5">
+                    Stardust
+                    <span class="badge bg-warning text-dark align-middle">4.0★</span>
+                </h1>
+                <p class="lead">By Neil Gaiman</p>
+                <p><strong>Genre:</strong> Fantasy, Adventure</p>
+                <p><strong>Price:</strong> ₹386</p>
+                <p><strong>ISBN:</strong> 978-0755322801</p>
+                
+                <div class="mt-4">
+                    <h4>Book Description</h4>
+                    <p class="p-4 mb-3 bg-body-tertiary rounded-3">
+                        A young man's journey into the magical land of Stormhold to retrieve a fallen star, only to discover the star is a woman, leading to adventures filled with witches, pirates, and royalty.
+                    </p>
+                    <div class="progress" role="progressbar" aria-label="Reading progress" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar bg-success" style="width: 100%"></div>
+                    </div>
+                    <small class="text-muted d-block mt-1">Reading Progress: 100%</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.js"></script>
+
+  <script>
+    // Show alert message using Bootstrap 5 alert component
+    function showAlert(message, type = 'info') {
+      const alertContainer = document.getElementById('alert-container');
+
+      // Create alert div with Bootstrap classes
+      const alertDiv = document.createElement('div');
+      alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+      alertDiv.role = 'alert';
+
+      alertDiv.innerHTML = `
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      `;
+
+      alertContainer.appendChild(alertDiv);
+
+      // Auto dismiss after 3 seconds with fade out
+      setTimeout(() => {
+        // Remove 'show' class to trigger fade out
+        alertDiv.classList.remove('show');
+        alertDiv.classList.add('hide');
+        alertDiv.addEventListener('transitionend', () => {
+          alertDiv.remove();
+        });
+      }, 3000);
+    }
+
+    // Dummy placeholder for showToast (not implemented)
+    function showToast() {
+      alert("Toast feature not implemented yet.");
+    }
+
+    // Dummy placeholder for simulateCheckout (not implemented)
+    function simulateCheckout(bookId) {
+      alert("Buy Now! feature not implemented yet for book " + bookId);
+    }
+  </script>
+
+
+
+    
+    
+    <!-- Customer Contact Form -->
+    <div class="container my-5">
+        <hr>
+        <h2 class="mb-4">Contact Us</h2>
+        <form>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label for="contactName" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="contactName" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="contactEmail" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="contactEmail" required>
+                </div>
+            </div>
+
+            <div class="mb-3 mt-3">
+                <label for="inquiryType" class="form-label">Type of Inquiry</label>
+                <select id="inquiryType" class="form-select">
+                    <option selected>General Question</option>
+                    <option>Product Inquiry</option>
+                    <option>Order Support</option>
+                    <option>Feedback</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="contactMessage" class="form-label">Message</label>
+                <textarea class="form-control" id="contactMessage" rows="4" required></textarea>
+            </div>
+
+            <div class="mb-3">
+                <p class="mb-2">Rate your experience:</p>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="rating" id="rating1" value="1" required>
+                    <label class="form-check-label" for="rating1">1</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="rating" id="rating2" value="2">
+                    <label class="form-check-label" for="rating2">2</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="rating" id="rating3" value="3">
+                    <label class="form-check-label" for="rating3">3</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="rating" id="rating4" value="4">
+                    <label class="form-check-label" for="rating4">4</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="rating" id="rating5" value="5">
+                    <label class="form-check-label" for="rating5">5</label>
+                </div>
+            </div>
+
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="newsletterCheck">
+                <label class="form-check-label" for="newsletterCheck">Sign up for our newsletter</label>
+            </div>
+
+            <button type="submit" class="btn btn-light">Submit</button>
+        </form>
+    </div>
+    
+    <!-- Toast container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="wishlistToast" class="toast align-items-center text-bg-secondary border-0" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="d-flex">
+          <div class="toast-body">
+            Book added to wishlist!
+          </div>
+          <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Off-canvas menu -->
+    <div class="offcanvas offcanvas-start bg-light" tabindex="-1" id="offcanvasFilters" aria-labelledby="offcanvasFiltersLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasFiltersLabel">Filters</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <p><strong>Genre</strong></p>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="fictionCheck">
+                <label class="form-check-label" for="fictionCheck">Fiction</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="scifiCheck">
+                <label class="form-check-label" for="scifiCheck">Science Fiction</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="fantasyCheck">
+                <label class="form-check-label" for="fantasyCheck">Fantasy</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="biographyCheck">
+                <label class="form-check-label" for="biographyCheck">Biography</label>
+            </div>
+            
+            <hr class="my-4">
+
+            <p><strong>Price Range</strong></p>
+            <label for="priceRange" class="form-label">Min/Max: <span id="priceValue">500</span></label>
+            <input type="range" class="form-range" min="100" max="1000" step="10" value="500" id="priceRange">
+        </div>
+    </div>
+    
+    
+</body>
+</html>

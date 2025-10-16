@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Responsive Registration</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .registration-bg {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 100%); 
+        }
+        .registration-card {
+            border: none;
+            border-radius: 1.5rem !important;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15); 
+            transition: transform 0.3s ease-in-out;
+        }
+        .form-control:focus {
+            border-color: var(--bs-primary) !important;
+            box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25) !important;
+        }
+        .form-control-icon-left {
+            padding-left: 2.5rem !important; 
+            padding-top: 0.75rem !important; 
+            padding-bottom: 0.75rem !important; 
+            border-radius: 0.5rem; 
+        }
+        .input-icon {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 0;
+            margin-left: 0.75rem; 
+            color: #6c757d;
+            height: 20px;
+            width: 20px;
+            z-index: 5;
+        }
+    </style>
+</head>
+<body class="registration-bg">
+
+    <div class="container d-flex justify-content-center align-items-center flex-column py-5 min-vh-100">
+        <div class="row w-100 justify-content-center">
+            <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5">
+                <div class="card registration-card p-4 p-md-5">
+                    <div class="card-body">
+
+                        <div class="text-center mb-5">
+                            <h1 class="display-6 fw-bold text-primary">Create Account</h1>
+                            <p class="text-muted">Join us and access powerful features</p>
+                        </div>
+
+                        <form id="registrationForm">
+
+                            <div class="mb-4">
+                                <label for="fullNameInput" class="form-label text-start d-block fw-medium text-secondary">Full Name</label>
+                                <div class="position-relative">
+                                    <input type="text" id="fullNameInput" 
+                                        class="form-control form-control-icon-left" placeholder="John Doe" required>
+                                    
+                                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                        <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="emailInput" class="form-label text-start d-block fw-medium text-secondary">Email Address</label>
+                                <div class="position-relative">
+                                    <input type="email" id="emailInput" 
+                                        class="form-control form-control-icon-left" placeholder="name@example.com" required>
+                                    
+                                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="passwordInput" class="form-label text-start d-block fw-medium text-secondary">Password</label>
+                                <div class="position-relative">
+                                    <input type="password" id="passwordInput" 
+                                        class="form-control form-control-icon-left" placeholder="********" required>
+                                    
+                                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                        <path fill-rule="evenodd" d="M18 8a6 6 0 01-7.743 5.743L10 14h-.256A6 6 0 112 8c0 1.558.583 3.01 1.564 4.227l-.37.37c-.89.89-1.272 2.37-1.294 3.504A1 1 0 003 18h14a1 1 0 00.75-1.625l-1.294-1.294c.981-1.217 1.564-2.669 1.564-4.227zM9 11a1 1 0 112 0 1 1 0 01-2 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="confirmPasswordInput" class="form-label text-start d-block fw-medium text-secondary">Confirm Password</label>
+                                <div class="position-relative">
+                                    <input type="password" id="confirmPasswordInput" 
+                                        class="form-control form-control-icon-left" placeholder="********" required>
+                                    
+                                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                        <path fill-rule="evenodd" d="M18 8a6 6 0 01-7.743 5.743L10 14h-.256A6 6 0 112 8c0 1.558.583 3.01 1.564 4.227l-.37.37c-.89.89-1.272 2.37-1.294 3.504A1 1 0 003 18h14a1 1 0 00.75-1.625l-1.294-1.294c.981-1.217 1.564-2.669 1.564-4.227zM9 11a1 1 0 112 0 1 1 0 01-2 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="d-grid pt-3">
+                                <button type="submit" class="btn btn-primary btn-lg rounded-pill fw-bold w-100 py-3 shadow-sm">
+                                    Sign Up
+                                </button>
+                            </div>
+                        </form>
+
+                        <div id="messageArea" class="mt-4"></div>
+
+                        <p class="text-center mt-5 text-muted">
+                            Already have an account? <a href="login.html" class="text-primary text-decoration-none fw-bold">Sign In</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('registrationForm');
+            const fullNameInput = document.getElementById('fullNameInput');
+            const emailInput = document.getElementById('emailInput');
+            const passwordInput = document.getElementById('passwordInput');
+            const confirmPasswordInput = document.getElementById('confirmPasswordInput');
+            const messageArea = document.getElementById('messageArea');
+
+            function displayMessage(message, type) {
+                const alertClass = {
+                    success: 'alert-success',
+                    warning: 'alert-warning',
+                    danger: 'alert-danger'
+                }[type] || 'alert-info'; 
+
+                messageArea.innerHTML = `
+                    <div class="alert ${alertClass} alert-dismissible fade show rounded-3 shadow-sm" role="alert">
+                        <strong class="fw-bold me-2">${type.charAt(0).toUpperCase() + type.slice(1)}!</strong> 
+                        <span class="small">${message}</span>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                `;
+            }
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                messageArea.innerHTML = ''; 
+
+                const fullName = fullNameInput.value.trim();
+                const email = emailInput.value.trim();
+                const password = passwordInput.value.trim();
+                const confirmPassword = confirmPasswordInput.value.trim();
+
+                if (!fullName || !email || !password || !confirmPassword) {
+                    displayMessage('Please fill in all fields.', 'warning');
+                    return;
+                }
+
+                if (password !== confirmPassword) {
+                    displayMessage('Passwords do not match. Please check and try again.', 'danger');
+                    return;
+                }
+
+                displayMessage('Registration successful! Redirecting to login page...', 'success');
+
+                setTimeout(() => {
+                    window.location.href = 'login.html'; 
+                }, 1500);
+
+            });
+        });
+    </script>
+</body>
+</html>
